@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact & Feedback Form</title>
+</head>
+<body>
+
+    <div style="text-align: center; margin-top: 20px;">
+        <h1>Contact & Feedback Form</h1>
+        <hr>
+        <p style="font-size: 16px; font-style: italic;">
+            Give your feedback or ask yuor quaries.
+        </p>
+        <hr>
+    </div>
+
+    <div style="margin-left: 80px; font-size: 16px;">
+        <form>
+            <table cellpadding="5">
+                
+                <tr>
+                    <td style="width: 150px;"><strong>Full Name:</strong></td>
+                    <td><input type="text" placeholder="Enter your name" style="width: 250px; padding: 4px;"></td>
+                </tr>
+
+                <tr>
+                    <td><strong>Email Address:</strong></td>
+                    <td><input type="email" placeholder="Enter your email" style="width: 250px; padding: 4px;"></td>
+                </tr>
+
+                <tr>
+                    <td><strong>Phone Number:</strong></td>
+                    <td><input type="text" placeholder="Enter your phone number" style="width: 250px; padding: 4px;"></td>
+                </tr>
+
+                <tr>
+                    <td><strong>Type of feedback:</strong></td>
+                    <td>
+                        <input type="radio" id="general" name="query" checked> <label for="general">Inquiry</label><br>
+                        <input type="radio" id="feedback" name="query"> <label for="feedback">Feedback</label><br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><strong>Your Feedback / Message:</strong></td>
+                    <td>
+                        <textarea placeholder="Write your feedback here..." rows="5" style="width: 400px;"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+
+            </table>
+        </form>
+    </div>
+
+</body>
+</html>
